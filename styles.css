@@ -1712,7 +1712,9 @@ h3 em {
 }
 
 .principle-grid article {
-  min-height: 310px;
+  display: flex;
+  min-height: 570px;
+  flex-direction: column;
   padding: 34px 32px 38px;
 }
 
@@ -1722,7 +1724,7 @@ h3 em {
 
 .principle-grid span {
   display: block;
-  margin-bottom: 70px;
+  margin-bottom: 48px;
   color: var(--gold-deep);
   font-family: var(--mono);
   font-size: 9px;
@@ -1741,6 +1743,28 @@ h3 em {
   color: var(--muted);
   font-size: 14px;
   line-height: 1.65;
+}
+
+.principle-grid .capability-summary {
+  color: var(--ink-soft);
+}
+
+.principle-grid .capability-tools {
+  margin-top: auto;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.capability-tools strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--gold-deep);
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
 }
 
 /* Perspectives */
@@ -2744,6 +2768,10 @@ h3 em {
   .principle-grid article {
     min-height: auto;
     padding: 30px 22px 34px;
+  }
+
+  .principle-grid .capability-tools {
+    margin-top: 30px;
   }
 
   .principle-grid article + article,
